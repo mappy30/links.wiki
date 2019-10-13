@@ -41,3 +41,7 @@ i.e. The certificate is not trusted because it is self-signed. The certificate i
 
 you wil get "SAP HANA Cloud Connector Login" screen
 
+
+link to enter values in cloud connector: 
+
+https://help.sap.com/viewer/6d3eac5a9e3144a7b43932a1078c7628/Cloud/en-US/f80ca2ed71a844498073ff5692b5036f.html
