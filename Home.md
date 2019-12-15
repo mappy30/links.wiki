@@ -1,5 +1,7 @@
 Welcome to the links wiki!
 
+blog to make ui5 work https://sapinsider.wispubs.com/Assets/Articles/2016/February/SPJ-OData-Service-and-SAP-Fiori-A-Step-by-Step-Tutorial
+
 https://wiki.scn.sap.com/wiki/display/ABAP/XLSX+Upload+-+Unified+Approach
 
 https://www.sap.com/documents/2015/07/ced1ac7f-527c-0010-82c7-eda71af511fa.html
